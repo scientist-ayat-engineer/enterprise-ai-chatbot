@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%92%AC%3C/text%3E%3C/svg%3E">
+<title>Nova by Nexora – AI Customer Support for Modern Banks</title>
+<meta name="description" content="Nova is an AI-powered enterprise customer support chatbot built with FastAPI and the Groq LLM API.">
+<meta property="og:title" content="Nova by Nexora – AI Customer Support">
+<meta property="og:description" content="Instant, context-aware customer support powered by Groq LLMs.">
+<!--API_BASE-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="fx"></div><div class="orb o1"></div><div class="orb o2"></div>
+<nav><div class="wrap">
+ <a class="brand" href="#top"><div class="logo">N</div>Nova<span style="font-weight:500;color:var(--muted);font-size:13px">by Nexora</span></a>
+ <div class="links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#tech">Tech</a><a href="#faq">FAQ</a></div>
+ <button class="icon" id="mode" aria-label="Toggle dark or light mode">☾</button>
+ <button class="btn open">Try Nova ➤</button>
+</div></nav>
+<div class="wrap" id="top">
+ <div class="hero">
+  <div>
+   <span class="pill"><span class="dot"></span>Powered by Groq LLMs · Live demo</span>
+   <h1>Customer support that <span class="g">never sleeps.</span></h1>
+   <p class="lead">Nova is an AI assistant for banks and enterprises. It understands questions, remembers the conversation and replies like a trained support agent, in seconds.</p>
+   <div class="cta"><button class="btn open">Chat with Nova ➤</button><a class="btn ghost" href="#how">See how it works</a></div>
+  </div>
+  <div class="card demo">
+   <div class="top"><div class="logo">N</div><div>Nova<small>● Online · replies in seconds</small></div></div>
+   <div class="m u">My card was stolen, help!</div>
+   <div class="m b">I'm sorry to hear that. I can <b>freeze</b> it instantly and order a <b>replacement</b>. Shall I freeze it now?</div>
+   <div class="m u">Yes please</div>
+   <div class="m b">Done ✅ Your card is frozen. A replacement arrives in <b>3–5 working days</b>.</div>
+  </div>
+ </div>
+ <div class="stats rv">
+  <div class="card stat"><b class="g">92%</b><span>Queries auto-resolved*</span></div>
+  <div class="card stat"><b class="g">&lt;2s</b><span>Average response*</span></div>
+  <div class="card stat"><b class="g">24/7</b><span>Availability</span></div>
+  <div class="card stat"><b class="g">40%</b><span>Lower support cost*</span></div>
+ </div>
+ <p style="text-align:center;color:var(--muted);font-size:12px">*Illustrative targets for this demo project.</p>
+</div>
+<section id="features"><div class="wrap">
+ <div class="eyebrow">Features</div><h2>Everything a support team needs</h2><p class="sub">A production-style assistant, built on a clean Python backend and a fast, accessible web frontend.</p>
+ <div class="grid">
+  <div class="card feat rv"><i>🧠</i><h3>Smart LLM replies</h3><p>Groq-hosted large language models generate helpful, accurate answers in real time.</p></div>
+  <div class="card feat rv"><i>💬</i><h3>Conversation memory</h3><p>Nova remembers earlier messages, so customers never repeat themselves.</p></div>
+  <div class="card feat rv"><i>🎭</i><h3>Professional persona</h3><p>A tuned system prompt keeps every reply polite, on-brand and accurate.</p></div>
+  <div class="card feat rv"><i>🛡️</i><h3>Secure by design</h3><p>API keys live in <b>.env</b>, never in code or GitHub. A .env.example is included.</p></div>
+  <div class="card feat rv"><i>🎙️</i><h3>Voice input</h3><p>Customers can simply speak their question using the built-in microphone.</p></div>
+  <div class="card feat rv"><i>🤝</i><h3>Human handoff</h3><p>Complex issues are escalated to a real agent with the full chat history.</p></div>
+ </div>
+</div></section>
+<section id="how"><div class="wrap">
+ <div class="eyebrow">How it works</div><h2>From question to answer in three steps</h2><p class="sub">A simple, reliable request flow between the browser, the API and the model.</p>
+ <div class="steps">
+  <div class="card step rv"><h3>Customer asks</h3><p>The user types or speaks a question in the chat. Empty messages are validated before sending.</p></div>
+  <div class="card step rv"><h3>Backend + Groq</h3><p>The Python API adds the system prompt and chat history, then calls the Groq LLM securely.</p></div>
+  <div class="card step rv"><h3>Instant reply</h3><p>The answer streams back with markdown formatting, or escalates to a human when needed.</p></div>
+ </div>
+</div></section>
+<section id="tech"><div class="wrap">
+ <div class="eyebrow">Tech stack</div><h2>Built with modern tools</h2><p class="sub">Lightweight, free to host and easy to extend.</p>
+ <div class="stack rv"><span>🐍 Python</span><span>⚡ FastAPI</span><span>🧠 Groq API</span><span>🔐 python-dotenv</span><span>🌐 HTML · CSS · JS</span><span>▲ Vercel</span><span>🔥 Firebase</span></div>
+</div></section>
+<section id="faq"><div class="wrap" style="max-width:780px">
+ <div class="eyebrow">FAQ</div><h2>Questions, answered</h2><p class="sub">Quick answers about Nova.</p>
+ <details class="card rv"><summary>Is my API key safe?</summary><p>Yes. The key is stored in a .env file on the server and is never sent to the browser or committed to GitHub.</p></details>
+ <details class="card rv"><summary>Does Nova remember the conversation?</summary><p>Within a conversation, yes. Previous messages are sent with each request so replies stay in context.</p></details>
+ <details class="card rv"><summary>What if the AI service is down?</summary><p>The app shows a friendly error message instead of crashing, and the user can retry or ask for a human agent.</p></details>
+ <details class="card rv"><summary>Where is it deployed?</summary><p>The frontend and API are designed for Vercel, with Firebase available for hosting or accounts.</p></details>
+</div></section>
+<section><div class="wrap"><div class="card banner rv"><h2 style="margin-top:0">Ready to meet <span class="g">Nova?</span></h2><p class="sub" style="margin:0 auto 22px">Ask about cards, refunds, payments or accounts and see it answer live.</p><button class="btn open">Start chatting ➤</button></div></div></section>
+<footer><div class="wrap"><span>© 2026 Nexora Bank · Student demo project</span><span>Built with FastAPI + Groq</span></div></footer>
+<button class="fab open" aria-label="Open Nova chat">💬</button>
+
+<div id="ov" role="dialog" aria-label="Nova chat">
+<div class="app">
+ <aside class="card" id="side">
+  <div class="brand"><div class="logo">N</div>Nova</div>
+  <button class="btn new" id="new" style="justify-content:center">＋ New conversation</button>
+  <div class="lbl">Recent chats</div><div class="hist" id="hist"></div>
+  <div class="status"><span class="dot"></span>All systems operational</div>
+ </aside>
+ <main class="card">
+  <div class="hd">
+   <button class="icon" id="menu" aria-label="Chats">☰</button><div class="hav">N</div>
+   <h4>Nova · AI Support Assistant<small><span class="dot"></span>Online · replies in seconds</small></h4>
+   <button class="icon" id="mode2" aria-label="Toggle dark or light mode">☾</button>
+   <button class="icon" id="close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="log" aria-live="polite"></div><div class="err" id="err"></div><div class="chips" id="chips"></div>
+  <div class="bar">
+   <button class="icon mic" id="mic" aria-label="Voice input">🎙</button>
+   <div class="field"><input id="in" placeholder="Ask Nova anything about your account…" autocomplete="off" aria-label="Message"></div>
+   <button class="send" id="send" aria-label="Send">➤</button>
+  </div>
+ </main>
+</div></div>
+<script src="/static/script.js" defer></script>
+</body>
+</html>
