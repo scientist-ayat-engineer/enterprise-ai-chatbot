@@ -17,3 +17,5 @@ firebase-public/
 .DS_Store
 .idea/
 .vscode/
+.venv312/
+.ruff_cache/
