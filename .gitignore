@@ -19,3 +19,6 @@ firebase-public/
 .vscode/
 .venv312/
 .ruff_cache/
+
+.vercel
+.env*

@@ -300,6 +300,8 @@ Starts only when **CI succeeds on `main`** (or manually from the Actions tab).
 
 Steps are skipped with a notice if the matching secrets are missing, so the pipeline never fails just because an optional target is not set up.
 
+<!-- CI/CD automatic deployment test -->
+
 ### Setup
 
 In your GitHub repository go to **Settings → Secrets and variables → Actions** and add:
@@ -321,7 +323,7 @@ Dependabot (`.github/dependabot.yml`) opens weekly pull requests to keep Python 
 
 ## 🗺️ Roadmap
 
-- [x] CI/CD with GitHub Actions
+- [ ] CI/CD with GitHub Actions
 - [ ] Real-time token streaming (Server-Sent Events)
 - [ ] Firebase Authentication and cloud-saved chat history
 - [ ] Retrieval-Augmented Generation (RAG) over a bank FAQ knowledge base
