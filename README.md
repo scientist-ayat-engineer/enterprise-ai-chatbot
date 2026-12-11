@@ -4,7 +4,7 @@
 
 **An AI assistant that answers customer questions instantly, remembers the conversation and sounds like a trained support agent.**
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-LLM_API-F55036?style=for-the-badge&logo=lightning&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -103,7 +103,7 @@ sequenceDiagram
 
 | Layer | Technology |
 |---|---|
-| **Backend** | Python 3.10+, FastAPI, Uvicorn |
+| **Backend** | Python 3.11+, FastAPI, Uvicorn |
 | **LLM** | Groq API (`llama-3.3-70b-versatile` by default) |
 | **Config** | python-dotenv |
 | **Frontend** | HTML5, CSS3, vanilla JavaScript |
@@ -147,7 +147,7 @@ enterprise-ai-chatbot/
 
 ## ⚙️ Installation
 
-**Prerequisites:** Python 3.10+, Git, and a free [Groq API key](https://console.groq.com/keys).
+**Prerequisites:** Python 3.11+, Git, and a free [Groq API key](https://console.groq.com/keys).
 
 ```bash
 # 1. Clone the repository
@@ -273,7 +273,7 @@ Every change is checked automatically with **GitHub Actions**, and only code tha
 flowchart LR
     A[Push / Pull Request] --> B{CI}
     B -->|Ruff lint| C[All checks pass]
-    B -->|pytest on Python 3.10 / 3.11 / 3.12| C
+    B -->|pytest on Python  3.11 / 3.12| C
     B -->|JS syntax check| C
     B -->|Secrets check| C
     C -->|all green on main| D[CD: Vercel production]
@@ -287,7 +287,7 @@ Runs on every push and pull request to `main`.
 | Job | What it does |
 |---|---|
 | **Lint (Ruff)** | Checks code style and common bugs |
-| **Tests** | Runs the pytest suite on Python 3.10, 3.11 and 3.12 |
+| **Tests** | Runs the pytest suite on Python 3.11 and 3.12 |
 | **Frontend check** | Validates `script.js` syntax and that the required files exist |
 | **Secrets check** | Fails the build if a `.env` file or a Groq key (`gsk_...`) is committed |
 
