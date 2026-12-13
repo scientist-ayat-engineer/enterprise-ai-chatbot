@@ -14,15 +14,15 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)
-![CI](https://github.com/scientistayat-engineer/enterprise-ai-chatbot/actions/workflows/ci.yml/badge.svg)
-![CD](https://github.com/scientistayat-engineer/enterprise-ai-chatbot/actions/workflows/cd.yml/badge.svg)
+![CI](https://github.com/scientist-ayat-engineer/enterprise-ai-chatbot/actions/workflows/ci.yml/badge.svg)
+![CD](https://github.com/scientist-ayat-engineer/enterprise-ai-chatbot/actions/workflows/cd.yml/badge.svg)
 ![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Lint](https://img.shields.io/badge/Lint-Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 ![PRs](https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square)
 ![Made with love](https://img.shields.io/badge/Made_with-❤-ef4444?style=flat-square)
 
-[**🚀 Live Demo**](https://YOUR-APP.vercel.app) · [**📂 Repository**](https://github.com/scientistayat-engineer/enterprise-ai-chatbot) · [**🐞 Report a Bug**](https://github.com/scientistayat-engineer/enterprise-ai-chatbot/issues)
+[**🚀 Live Demo**](https://enterprise-ai-chatbot-six.vercel.app) · [**📂 Repository**](https://github.com/scientistayat-engineer/enterprise-ai-chatbot) · [**🐞 Report a Bug**](https://github.com/scientistayat-engineer/enterprise-ai-chatbot/issues)
 
 </div>
 
